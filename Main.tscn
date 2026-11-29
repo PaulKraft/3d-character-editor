@@ -1,3 +1,15 @@
 [gd_scene format=3 uid="uid://doaqqtmpn35cf"]
 
+[sub_resource type="BoxMesh" id="BoxMesh_0w6vx"]
+
 [node name="Main3DView" type="Node3D" unique_id=991124223]
+
+[node name="Camera3D" type="Camera3D" parent="." unique_id=1737555912]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.22377884, 2.335154)
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=302478796]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 2.311017)
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=1882517336]
+transform = Transform3D(0.79863554, 0.22544387, 0.5579932, 0, 0.92718387, -0.3746066, -0.601815, 0.29917416, 0.740482, 0, 0, -0.20717907)
+mesh = SubResource("BoxMesh_0w6vx")
