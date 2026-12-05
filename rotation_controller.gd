@@ -1,9 +1,10 @@
 extends Node3D
 
-## Angular velocity: 90 degrees per second.
-const ROTATION_SPEED_RAD_PER_SEC: float = PI / 2.0
+## Angular velocity in degrees per second.
+@export_range(0.0, 360.0, 1.0)
+var rotation_speed_deg_per_sec: float = 90.0 
 
-# Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(delta: float) -> void:
-	var rotation_angle: float = ROTATION_SPEED_RAD_PER_SEC * delta
-	rotate_y(rotation_angle)
+	var rotation_speed_rad_per_sec: float = deg_to_rad(rotation_speed_deg_per_sec)
+	var rotation_angle_rad: float = rotation_speed_rad_per_sec * delta
+	rotate_y(rotation_angle_rad)
