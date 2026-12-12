@@ -15,4 +15,7 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 2.311017)
 [node name="TestCube" type="MeshInstance3D" parent="." unique_id=1882517336]
 transform = Transform3D(0.79863554, 0.22544388, 0.5579931, 0, 0.9271838, -0.37460664, -0.601815, 0.2991742, 0.7404819, 0, 0, -0.20717907)
 mesh = SubResource("BoxMesh_0w6vx")
+
+[node name="RotationController" type="Node" parent="TestCube" unique_id=344556629 node_paths=PackedStringArray("target")]
 script = ExtResource("1_glv2v")
+target = NodePath("..")
